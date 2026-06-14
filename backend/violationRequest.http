@@ -1,0 +1,51 @@
+### log violation 1
+
+POST http://localhost:5000/violation-api/log-violation
+Content-Type: application/json
+
+{
+  "examId": "6a2acc161f3c3c956e80c4f3",
+  "type": "tab-switch",
+  "message": "Student switched away from the exam tab",
+  "severity": "medium"
+}
+
+### log violation 2
+
+POST http://localhost:5000/violation-api/log-violation
+Content-Type: application/json
+
+{
+  "examId": "6a2acc161f3c3c956e80c4f3",
+  "type": "fullscreen-exit",
+  "message": "Student exited full screen mode",
+  "severity": "medium"
+}
+
+### log violation 3
+
+POST http://localhost:5000/violation-api/log-violation
+Content-Type: application/json
+
+{
+  "examId": "6a2acc161f3c3c956e80c4f3",
+  "type": "phone-detected",
+  "message": "Proctoring camera detected a smartphone in frame",
+  "severity": "high"
+}
+
+### get student violations
+
+GET http://localhost:5000/violation-api/student-violations/6a2ad8f6e6db9a4d5772f7a9
+
+### get exam violations
+
+GET http://localhost:5000/violation-api/exam-violations/6a2acc161f3c3c956e80c4f3
+
+### get admin dashboard
+
+GET http://localhost:5000/admin-api/dashboard
+
+### get admin analytics
+
+GET http://localhost:5000/admin-api/analytics

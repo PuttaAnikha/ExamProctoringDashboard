@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Production builds
+/frontend/dist/
+
+# Code compiler temporary run directories
+/backend/temp_dir_*/
+/backend/temp_java_test/
+
+# Environments & Sensitive Credentials
+.env
+.env.*
+!.env.example
+*.env
+
+# System / IDE settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

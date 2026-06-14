@@ -1,0 +1,52 @@
+### create exam
+
+POST http://localhost:5000/exam-api/create-exam
+Content-Type: application/json
+
+{
+  "title": "Data Structures  ",
+  "description": "Mock test for DSA midterms.",
+  "duration": 60,
+  "startTime": "2026-06-01T10:00:00.000Z",
+  "endTime": "2026-06-01T12:00:00.000Z",
+  "allowedViolations": 0,
+  "isActive": true
+}
+
+### create inactive exam
+
+POST http://localhost:5000/exam-api/create-exam
+Content-Type: application/json
+
+{
+  "title": "Advanced Quantum Computing",
+  "description": "This is an inactive exam.",
+  "duration": 90,
+  "startTime": "2026-06-15T09:00:00.000Z",
+  "endTime": "2026-06-15T11:00:00.000Z",
+  "allowedViolations": 1,
+  "isActive": false
+}
+
+### get all exams
+
+GET http://localhost:5000/exam-api/all-exams
+
+### get specific exam
+
+GET http://localhost:5000/exam-api/exam/6a2acc9a1f3c3c956e80c4f4
+
+### update exam
+
+PUT http://localhost:5000/exam-api/update-exam/6a2acc9a1f3c3c956e80c4f4
+Content-Type: application/json
+
+{
+  "title": "Data Structures Final Exam",
+  "description": "Updated midterm mock test description.",
+  "allowedViolations": 3
+}
+
+### delete exam
+
+DELETE http://localhost:5000/exam-api/delete-exam/6a2acc9a1f3c3c956e80c4f4

@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #0b0f17;
+  color: #f3f4f6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism styling */
+.glass {
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card {
+  background: rgba(17, 24, 39, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-nav {
+  background: rgba(11, 15, 23, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Animations */
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Light Theme Styles */
+.light-theme {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+.light-theme body {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+.light-theme div.min-h-screen,
+.light-theme .min-h-screen {
+  background-color: #f8fafc !important;
+}
+.light-theme aside {
+  background-color: #ffffff !important;
+  border-right: 1px solid #e2e8f0 !important;
+}
+.light-theme aside span.text-white {
+  color: #0f172a !important;
+}
+.light-theme aside span.text-slate-400 {
+  color: #64748b !important;
+}
+.light-theme aside h4.text-white {
+  color: #0f172a !important;
+}
+.light-theme aside p.text-slate-400 {
+  color: #64748b !important;
+}
+.light-theme aside nav a {
+  color: #475569 !important;
+}
+.light-theme aside nav a:hover {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+.light-theme aside nav a.bg-indigo-600\/15 {
+  background-color: rgba(79, 70, 229, 0.08) !important;
+  color: #4f46e5 !important;
+  border-left-color: #4f46e5 !important;
+}
+.light-theme aside nav a.bg-indigo-600\/15 span {
+  color: #4f46e5 !important;
+}
+.light-theme aside .bg-indigo-950\/40 {
+  background-color: rgba(79, 70, 229, 0.08) !important;
+  border-color: rgba(79, 70, 229, 0.15) !important;
+  color: #4f46e5 !important;
+}
+.light-theme header {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  color: #0f172a !important;
+}
+.light-theme header h2, 
+.light-theme header span {
+  color: #0f172a !important;
+}
+.light-theme header div.bg-rose-500\/10 {
+  background-color: rgba(239, 68, 68, 0.08) !important;
+  border-color: rgba(239, 68, 68, 0.15) !important;
+}
+.light-theme header div.bg-rose-500\/10 span {
+  color: #ef4444 !important;
+}
+.light-theme header div.bg-indigo-650\/10 {
+  background-color: rgba(79, 70, 229, 0.08) !important;
+  border-color: rgba(79, 70, 229, 0.15) !important;
+}
+.light-theme header div.bg-indigo-650\/10 span {
+  color: #4f46e5 !important;
+}
+.light-theme .glass-card {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05) !important;
+}
+.light-theme .glass-card h1, 
+.light-theme .glass-card h2, 
+.light-theme .glass-card h3, 
+.light-theme .glass-card h4, 
+.light-theme .glass-card strong {
+  color: #0f172a !important;
+}
+.light-theme .glass-card p, 
+.light-theme .glass-card span {
+  color: #475569 !important;
+}
+.light-theme .glass-card .bg-slate-900\/40 {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #334155 !important;
+}
+.light-theme .glass-card .bg-slate-900\/40 span {
+  color: #334155 !important;
+}
+.light-theme .glass-card .bg-slate-900\/40 p {
+  color: #475569 !important;
+}
+.light-theme .glass-card select, 
+.light-theme .glass-card input {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+.light-theme .glass-card select option {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+.light-theme .glass-card button.bg-slate-800 {
+  background-color: #f1f5f9 !important;
+  color: #4f46e5 !important;
+  border: 1px solid #cbd5e1 !important;
+}
+.light-theme .glass-card button.bg-slate-800:hover {
+  background-color: #e2e8f0 !important;
+}
+.light-theme .glass-card button.bg-slate-900 {
+  background-color: #f8fafc !important;
+  color: #94a3b8 !important;
+  border: 1px solid #cbd5e1 !important;
+}
+.light-theme main {
+  color: #0f172a !important;
+}
+.light-theme main h1, 
+.light-theme main h2, 
+.light-theme main h3, 
+.light-theme main h4 {
+  color: #0f172a !important;
+}
+.light-theme main p {
+  color: #334155 !important;
+}
+.light-theme table tr {
+  border-bottom-color: #e2e8f0 !important;
+}
+.light-theme table tr:hover {
+  background-color: #f8fafc !important;
+}
+.light-theme table th {
+  background-color: #f1f5f9 !important;
+  color: #475569 !important;
+}
+.light-theme table td {
+  color: #334155 !important;
+}
+.light-theme table td span.text-white {
+  color: #0f172a !important;
+}
+.light-theme table td font {
+  color: #334155 !important;
+}
+.light-theme .bg-slate-800 {
+  background-color: #e2e8f0 !important;
+  color: #334155 !important;
+}
+.light-theme .bg-slate-800:hover {
+  background-color: #cbd5e1 !important;
+}
+.light-theme .text-slate-300 {
+  color: #334155 !important;
+}
+.light-theme .text-slate-400 {
+  color: #475569 !important;
+}
+.light-theme .text-slate-200 {
+  color: #1e293b !important;
+}
+.light-theme .glass {
+  background: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+.light-theme .text-white {
+  color: #0f172a !important;
+}
+.light-theme .text-slate-100 {
+  color: #0f172a !important;
+}
+
+/* PDF Export Mode styles */
+.pdf-export-mode {
+  background-color: #ffffff !important;
+  color: #1e293b !important;
+  padding: 32px !important;
+}
+
+.pdf-export-mode .glass-card, 
+.pdf-export-mode .glass {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: none !important;
+}
+
+.pdf-export-mode h1, 
+.pdf-export-mode h2, 
+.pdf-export-mode h3, 
+.pdf-export-mode h4,
+.pdf-export-mode strong {
+  color: #0f172a !important;
+}
+
+.pdf-export-mode p,
+.pdf-export-mode span,
+.pdf-export-mode div {
+  color: #334155 !important;
+}
+
+.pdf-export-mode .text-indigo-400,
+.pdf-export-mode .text-indigo-300 {
+  color: #4f46e5 !important;
+}
+
+.pdf-export-mode .bg-slate-900\/40,
+.pdf-export-mode .bg-slate-900\/30 {
+  background-color: #f8fafc !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+.pdf-export-mode pre,
+.pdf-export-mode code {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+.pdf-export-mode button,
+.pdf-export-mode select {
+  display: none !important; /* Hide navigation and actions in exported PDF */
+}
+
+

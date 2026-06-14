@@ -1,0 +1,74 @@
+### add question 1
+
+POST http://localhost:5000/question-api/add-question
+Content-Type: application/json
+
+{
+  "examId": "6a2acc161f3c3c956e80c4f3",
+  "questionText": "What is the time complexity of searching in a balanced binary search tree?",
+  "options": [
+    "O(n)",
+    "O(log n)",
+    "O(n log n)",
+    "O(1)"
+  ],
+  "correctAnswer": "O(log n)",
+  "marks": 5,
+  "difficulty": "medium"
+}
+
+### add question 2
+
+POST http://localhost:5000/question-api/add-question
+Content-Type: application/json
+
+{
+  "examId": "6a2acc161f3c3c956e80c4f3",
+  "questionText": "Which data structure works on LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Linked List",
+    "Tree"
+  ],
+  "correctAnswer": "Stack",
+  "marks": 5,
+  "difficulty": "easy"
+}
+
+### add question 3
+
+POST http://localhost:5000/question-api/add-question
+Content-Type: application/json
+
+{
+  "examId": "6a2ad1291f3c3c956e80c4f8",
+  "questionText": "What is the worst case time complexity of Quick Sort?",
+  "options": [
+    "O(n log n)",
+    "O(n^2)",
+    "O(n)",
+    "O(log n)"
+  ],
+  "correctAnswer": "O(n^2)",
+  "marks": 10,
+  "difficulty": "hard"
+}
+
+### get exam questions
+
+GET http://localhost:5000/question-api/questions/6a2acc161f3c3c956e80c4f3
+
+### update question
+
+PUT http://localhost:5000/question-api/update-question/6a2ace461f3c3c956e80c4f5
+Content-Type: application/json
+
+{
+  "questionText": "Which data structure works strictly on LIFO principle?",
+  "marks": 6
+}
+
+### delete question
+
+DELETE http://localhost:5000/question-api/delete-question/6a2ace461f3c3c956e80c4f5

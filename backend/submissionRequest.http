@@ -1,0 +1,37 @@
+### submit exam
+
+POST http://localhost:5000/submission-api/submit-exam
+Content-Type: application/json
+
+{
+  "examId": "6a2acc161f3c3c956e80c4f3",
+  "answers": [
+    
+    {
+      "questionId": "6a2ada7488ba5b50408a1ae7",
+      "selectedAnswer": "Stack"
+    }
+  ]
+}
+
+### verify duplicate submit
+
+POST http://localhost:5000/submission-api/submit-exam
+Content-Type: application/json
+
+{
+  "examId": "6a2ad1881f3c3c956e80c4fa",
+  "answers": []
+}
+
+### get specific submission
+
+GET http://localhost:5000/submission-api/submission/6a2ad30c6c0449e8438f8099
+
+### get student submissions
+
+GET http://localhost:5000/submission-api/student-submissions/6a203bcd1a4d50c2252f7d49
+
+### get exam submissions
+
+GET http://localhost:5000/submission-api/exam-submissions/6a2ad1291f3c3c956e80c4f8

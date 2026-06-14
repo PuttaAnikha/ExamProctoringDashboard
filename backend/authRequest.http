@@ -1,0 +1,95 @@
+### register student
+
+POST http://localhost:5000/auth-api/register
+Content-Type: application/json
+
+{
+  "name": "ram ",
+  "email": "ram@gmail.com",
+  "password": "ram123",
+  "role": "STUDENT",
+  "rollNumber": "A25-STUDENT-412"
+}
+
+### register admin
+
+POST http://localhost:5000/auth-api/register
+Content-Type: application/json
+
+{
+  "name": " Admin2",
+  "email": "admin2@gmail.com",
+  "password": "admin2",
+  "role": "ADMIN"
+}
+
+### register proctor
+
+POST http://localhost:5000/auth-api/register
+Content-Type: application/json
+
+{
+  "name": "anikha",
+  "email": "anikha@gmail.com",
+  "password": "anikha",
+  "role": "PROCTOR"
+}
+
+### login student
+
+POST http://localhost:5000/auth-api/login
+Content-Type: application/json
+
+{
+  "email": "ram@gmail.com",
+  "password": "ram123"
+}
+
+### login admin
+
+POST http://localhost:5000/auth-api/login
+Content-Type: application/json
+
+{
+  "email": "admin@gmail.com",
+  "password": "admin1"
+}
+
+### login proctor
+
+POST http://localhost:5000/auth-api/login
+Content-Type: application/json
+
+{
+  "email": "anikha@gmail.com",
+  "password": "anikha"
+}
+
+### get profile
+
+GET http://localhost:5000/auth-api/profile
+
+### logout
+
+GET http://localhost:5000/auth-api/logout
+
+### add admin by existing admin (requires logging in as admin first)
+
+POST http://localhost:5000/admin-api/add-admin
+Content-Type: application/json
+
+{
+  "name": " Admin2",
+  "email": "admin2@gmail.com",
+  "password": "admin2"
+}
+
+### login with new admin
+
+POST http://localhost:5000/auth-api/login
+Content-Type: application/json
+
+{
+  "email": "admin2@gmail.com",
+  "password": "admin2"
+}
