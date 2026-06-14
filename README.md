@@ -2,6 +2,11 @@
 
 Aegis Proctor is a premium, full-stack, real-time online examination platform equipped with automated AI-assisted proctoring. The application is built using a modern decoupled architecture: a React frontend powered by Vite and Monaco Editor, and a Node.js/Express backend integrated with MongoDB/Mongoose.
 
+## Live Deployments
+
+- **Frontend Application (Vercel)**: [exam-proctoring-dashboard-six.vercel.app](https://exam-proctoring-dashboard-six.vercel.app)
+- **Backend Service (Render)**: [examproctoringdashboard-1.onrender.com](https://examproctoringdashboard-1.onrender.com)
+
 ## Project Structure
 
 This repository contains two main directories:
