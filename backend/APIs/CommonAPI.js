@@ -87,10 +87,11 @@ authApp.post("/login", async (req, res) => {
             { expiresIn: "1d" }
         );
 
+        const isProduction = process.env.NODE_ENV === "production" || req.headers.origin?.includes("vercel.app");
         res.cookie("token", token, {
             httpOnly: true,
-            secure: process.env.NODE_ENV === "production",
-            sameSite: "lax",
+            secure: isProduction ? true : false,
+            sameSite: isProduction ? "none" : "lax",
             maxAge: 24 * 60 * 60 * 1000 // 1 day
         });
 
@@ -108,10 +109,11 @@ authApp.post("/login", async (req, res) => {
 
 // Route: Logout
 authApp.get("/logout", (req, res) => {
+    const isProduction = process.env.NODE_ENV === "production" || req.headers.origin?.includes("vercel.app");
     res.clearCookie("token", {
         httpOnly: true,
-        secure: process.env.NODE_ENV === "production",
-        sameSite: "lax"
+        secure: isProduction ? true : false,
+        sameSite: isProduction ? "none" : "lax"
     });
     return res.json({ message: "Logged out successfully" });
 });
