@@ -502,12 +502,12 @@ const LiveExamInterface = () => {
                 }
                 const isMinimized = window.outerWidth === 0 || window.outerHeight === 0 || window.innerWidth === 0 || window.innerHeight === 0;
                 if (isMinimized) {
-                    if (triggerImmediateSubmitRef.current) {
-                        triggerImmediateSubmitRef.current("window-minimized", "Window minimized during exam.");
+                    if (handleSecurityViolationRef.current) {
+                        handleSecurityViolationRef.current("window-minimized", "Window minimized during exam.", "high");
                     }
                 } else {
-                    if (triggerImmediateSubmitRef.current) {
-                        triggerImmediateSubmitRef.current("tab-switch", "User switched tabs or left browser view during exam.");
+                    if (handleSecurityViolationRef.current) {
+                        handleSecurityViolationRef.current("tab-switch", "User switched tabs or left browser view during exam.", "high");
                     }
                 }
             }
@@ -520,8 +520,8 @@ const LiveExamInterface = () => {
                 }
                 blurTimeout = setTimeout(() => {
                     if (document.visibilityState === "visible") {
-                        if (triggerImmediateSubmitRef.current) {
-                            triggerImmediateSubmitRef.current("focus-lost", "User lost window focus during exam.");
+                        if (handleSecurityViolationRef.current) {
+                            handleSecurityViolationRef.current("focus-lost", "User lost window focus during exam.", "high");
                         }
                     }
                 }, 250);
