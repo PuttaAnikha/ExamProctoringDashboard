@@ -226,7 +226,7 @@ submissionApp.get("/student-submissions/:studentId", VerifyToken, async (req, re
         }
 
         const submissions = await SubmissionModel.find({ student: studentId })
-            .populate("exam", "title description totalMarks duration")
+            .populate("exam", "title description totalMarks duration passingCriteriaType passingCriteriaValue")
             .populate("student", "name email rollNumber");
             
         return res.json(submissions);
@@ -242,7 +242,7 @@ submissionApp.get("/exam-submissions/:examId", VerifyToken, VerifyProctor, async
 
         const submissions = await SubmissionModel.find({ exam: examId })
             .populate("student", "name email rollNumber")
-            .populate("exam", "title description totalMarks");
+            .populate("exam", "title description totalMarks duration passingCriteriaType passingCriteriaValue");
             
         return res.json(submissions);
     } catch (error) {
