@@ -26,7 +26,7 @@ const Login = () => {
             if (user.role === "admin" || user.role === "proctor") {
                 navigate("/admin");
             } else {
-                navigate("/student");
+                navigate("/student/profile");
             }
         } catch (err) {
             setError(err.message || "Invalid credentials.");

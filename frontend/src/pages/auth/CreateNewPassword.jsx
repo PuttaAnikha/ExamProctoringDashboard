@@ -47,7 +47,7 @@ const CreateNewPassword = () => {
                 if (user?.role === "admin" || user?.role === "proctor") {
                     navigate("/admin");
                 } else {
-                    navigate("/student");
+                    navigate("/student/profile");
                 }
             }, 1500);
         } catch (err) {

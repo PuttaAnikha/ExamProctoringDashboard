@@ -31,7 +31,7 @@ const ProtectedRoute = ({ allowedRoles }) => {
         if (user.role === "admin" || user.role === "proctor") {
             return <Navigate to="/admin" replace />;
         }
-        return <Navigate to="/student" replace />;
+        return <Navigate to="/student/profile" replace />;
     }
 
     if (allowedRoles && !allowedRoles.includes(user.role)) {
@@ -39,7 +39,7 @@ const ProtectedRoute = ({ allowedRoles }) => {
         if (user.role === "admin" || user.role === "proctor") {
             return <Navigate to="/admin" replace />;
         }
-        return <Navigate to="/student" replace />;
+        return <Navigate to="/student/profile" replace />;
     }
 
     return <Outlet />;
